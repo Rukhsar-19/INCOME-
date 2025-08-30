@@ -1,0 +1,99 @@
+@import "../Fonts/Satoshi.css";
+.testimonial .custom-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.testimonial .custom-layout .left-col img {
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.testimonial .custom-layout .middle-col {
+  display: grid;
+  grid-template-rows: 0.6fr 0.3fr;
+  gap: 10px;
+}
+
+.testimonial .custom-layout .middle-top img {
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.testimonial .custom-layout .middle-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.testimonial .custom-layout .middle-bottom img {
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.testimonial .custom-layout .right-col {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 10px;
+}
+
+.testimonial .custom-layout .right-col img {
+  object-fit: cover;
+  border-radius: 12px;
+}
+.testimonial .custom-layout .play-icon {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.testimonial .custom-layout .play-icon i {
+  font-size: 1.5vw;
+  color: #7f00ff;
+}
+.testimonial .custom-layout .left-col {
+  position: relative;
+  z-index: 10;
+}
+.testimonial .custom-layout .middle-top {
+  position: relative;
+  z-index: 10;
+}
+.testimonial .custom-layout .middle-girl {
+  position: relative;
+}
+.testimonial .custom-layout .middle-boy {
+  position: relative;
+}
+.testimonial .custom-layout .right-one {
+  position: relative;
+}
+.testimonial .custom-layout .right-second {
+  position: relative;
+}
+.swiper-horizontal > .swiper-pagination-progressbar {
+  top: auto !important;
+  bottom: 100px !important;
+  height: var(--swiper-pagination-progressbar-size, 6px) !important;
+  border-radius: 20px !important;
+}
+.swiper-pagination-progressbar .swiper-pagination-progressbar-fill {
+  background-color: #7f00ff !important;
+}
+.swiper-pagination-progressbar {
+  background-color: grey !important;
+}
+.mySwiper {
+  margin-top: 97px;
+}

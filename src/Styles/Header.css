@@ -1,0 +1,44 @@
+@import "../Fonts/Satoshi.css";
+.header {
+  padding: 20px 0;
+
+  background-color: black;
+}
+.header .headlist {
+  display: flex;
+  justify-content: space-around;
+}
+.header .headlist li a {
+  text-decoration: none;
+  color: #9e9e9e;
+  font-size: 1.1vw;
+}
+.header .headlist .home-active {
+  color: white;
+  font-size: 1.1vw;
+}
+.header .headlist li a:hover {
+  color: #7f00ff;
+  transition: color 0.3s ease;
+}
+
+.header .headlist .home-active:hover {
+  color: #7f00ff;
+}
+.header .header-btn {
+  text-align: right;
+}
+.header .joinbtn {
+  border-radius: 30px;
+  padding: 8px 31px;
+  border: none;
+  font-size: 1.4vw;
+  font-weight: bold;
+  color: #585b54;
+  transition: all 0.3s ease;
+}
+.header .joinbtn:hover {
+  background-color: #7f00ff;
+  color: #fff;
+  cursor: pointer;
+}

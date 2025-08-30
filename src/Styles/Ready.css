@@ -1,0 +1,29 @@
+@import "../Fonts/Satoshi.css";
+.ready .ready-info {
+  position: relative;
+  z-index: 9;
+}
+.ready .ready-info .build-txt {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ready .ready-info .build-head {
+  color: white;
+  font-size: 2.5vw;
+  font-weight: bold;
+  text-align: center;
+}
+.ready .ready-info .build-para {
+  color: white;
+  font-size: 1.2vw;
+  text-align: center;
+  margin: 20px 0;
+}
+.ready .ready-info .ready-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

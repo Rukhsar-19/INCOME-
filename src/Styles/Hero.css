@@ -1,0 +1,52 @@
+@import "../Fonts/Satoshi.css";
+.hero {
+  position: relative;
+  z-index: 1;
+  background-image: url("../Assests//homeback.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* height: 150vh;
+  padding: 120px 0; */
+  padding-top: 77px;
+  padding-bottom: 500px;
+}
+.hero .hero-background {
+}
+.hero .hero-background .hero-txt {
+}
+.hero .hero-background .hero-head {
+  color: white;
+  font-size: 4vw;
+  font-weight: 700;
+  text-align: center;
+  line-height: 75px;
+}
+
+.hero .hero-background .hero-color {
+  color: #aa7cff;
+  font-size: 4vw;
+  margin-left: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+.hero .hero-background .hero-content {
+  color: white;
+  font-size: 1.1vw;
+  font-weight: 200;
+  text-align: center;
+  width: 53%;
+  margin: 20px auto;
+}
+.hero .hero-background .hero-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 17px;
+}
+.hero .hero-logos {
+  position: absolute;
+  bottom: 5px;
+  display: flex;
+  gap: 120px;
+}

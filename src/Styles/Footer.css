@@ -1,0 +1,72 @@
+@import "../Fonts/Satoshi.css";
+.footer {
+  padding-top: 110px;
+  padding-bottom: 25px;
+  border-top: 2px solid #3f3f3f;
+}
+.footer .footlist {
+  display: flex;
+  gap: 27px;
+}
+.footer .footlist li a {
+  text-decoration: none;
+  color: #adadad;
+  font-size: 1.1vw;
+  transition: all 0.3s ease;
+}
+.footer .logosfooter .socialicons {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  text-decoration: none;
+  background: #272727;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+.footer .footlist li a:hover {
+  color: #7f00ff;
+}
+
+.footer .logosfooter .socialicons:hover {
+  background: #7f00ff;
+}
+.footer .logosfooter .socialicons i {
+  font-size: 1.7vw;
+  color: #adadad;
+}
+.footer .logosfooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.footer .termandconditions {
+  float: right;
+  margin-top: 77px;
+}
+.footer .copyreserved {
+  margin-top: 77px;
+}
+.footer .copyreserved .copyright {
+  text-decoration: none;
+  color: #adadad;
+  font-size: 1vw;
+}
+.footer .termandconditions .privacy {
+  text-decoration: none;
+  color: #adadad;
+  font-size: 1vw;
+  margin-right: 30px;
+}
+.footer .termandconditions .terms {
+  text-decoration: none;
+  color: #adadad;
+  font-size: 1vw;
+}
+.footer .copyreserved .copyright:hover,
+.footer .termandconditions .privacy:hover,
+.footer .termandconditions .terms:hover {
+  color: #7f00ff;
+  transition: color 0.3s ease;
+}

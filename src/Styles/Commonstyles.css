@@ -1,0 +1,83 @@
+* {
+  outline: none;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-weight: 400;
+  font-family: "Satoshi", sans-serif;
+  font-style: normal;
+  background-color: #000000;
+}
+a,
+span {
+  font-weight: 400;
+  font-weight: 400;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+p,
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* main padding */
+.main-padding {
+  padding: 90px 0;
+}
+.circle-arrow {
+  border-radius: 50%;
+  width: 41px;
+  height: 41px;
+  background: white;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 8px;
+  transition: all 0.3s ease;
+}
+.circle-arrow i {
+  color: #7f00ff;
+  font-size: 1.5vw;
+}
+.getstart {
+  border-radius: 35px;
+  padding: 4px;
+  display: flex;
+  background: #7f00ff;
+  border: 0.5px solid #ffffff;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9vw;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.btn-txt {
+  padding-left: 19px;
+  font-weight: 700;
+}
+.getstart:hover {
+  background: white;
+  color: #7f00ff;
+}
+
+.getstart:hover .circle-arrow {
+  background: #7f00ff;
+}
+
+.getstart:hover .circle-arrow i {
+  color: white;
+}

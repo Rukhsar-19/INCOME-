@@ -1,0 +1,99 @@
+@import "../Fonts/Satoshi.css";
+.future .future-placeholders {
+  display: flex;
+
+  gap: 30px;
+  align-items: center;
+}
+.future .future-left {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+.future .future-placeholders .people-info {
+  margin-left: -18px;
+}
+.future .future-placeholders .members-head {
+  font-size: 1.5vw;
+  color: #904ee9;
+  font-weight: 600;
+}
+.future .future-placeholders .members-para {
+  font-size: 1.2vw;
+  color: white;
+}
+.future .future-right .pay-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 56px;
+}
+.future .future-right .monthly-charge {
+  font-size: 1.2vw;
+  color: #cacbce;
+}
+.future .future-right .tax-box {
+  padding: 32px;
+  margin: 28px 0;
+  background: #422474;
+  border-radius: 28px;
+  position: relative;
+  overflow: hidden; /* Ensures pseudo-element doesn’t spill */
+}
+
+.future .future-right .tax-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 2px; /* Border thickness */
+  border-radius: inherit;
+  background: linear-gradient(180deg, #fff, transparent);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.future .future-right .expenses {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.future .future-right .tax-name {
+  color: white;
+  font-size: 1.6vw;
+  font-weight: 600;
+}
+.future .future-right .tax-info {
+  margin: 10px 59px;
+}
+.future .future-right .tax-para {
+  color: white;
+  font-size: 1.3vw;
+}
+.explorebtn {
+  font-size: 1.2vw;
+  font-weight: 600;
+  border: none;
+  padding: 10px 31px;
+}
+.explorebtn i {
+  margin-left: 10px;
+}
+.explore-btn {
+  margin: 22px 0;
+}
+.future .future-right .followers {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.future .future-right .followers-head {
+  color: #cacbce;
+  font-size: 1.2vw;
+}
+.future .future-content {
+  color: #d0d0d0;
+  font-size: 1vw;
+}

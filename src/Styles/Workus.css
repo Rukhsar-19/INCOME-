@@ -1,0 +1,40 @@
+@import "../Fonts/Satoshi.css";
+.workus {
+  background-image: url("../Assests/coopcpic.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.workus .reasons-box {
+  background: #561ba7;
+  backdrop-filter: blur(50px);
+  border-radius: 20px;
+  padding: 30px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.workus .reasons-info {
+  margin-top: 135px;
+  display: flex;
+  justify-content: space-between;
+
+  align-items: center;
+}
+.workus .reasons-head {
+  color: white;
+  font-size: 1.5vw;
+  font-weight: 600;
+}
+.workus .reasons-color {
+  /* background: rgba(179, 179, 179, 0.2) !important; */
+  background-color: #462a6d;
+
+  border-radius: 20px;
+}
+.workus .reasons-content {
+  color: #cccccc;
+  font-size: 1vw;
+}
+

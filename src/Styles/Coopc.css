@@ -1,0 +1,61 @@
+@import "../Fonts/Satoshi.css";
+.coopc {
+  background-image: url("../Assests/coopcpic.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.coopc-parent {
+  margin-top: 10px;
+  display: flex;
+  margin-top: 82px;
+  gap: 10px;
+}
+
+.coopc-head {
+  color: rgb(140, 140, 140);
+  font-size: 3.5vw;
+   width: 76%; 
+  font-weight: 700;
+}
+.coopc-color {
+  color: white;
+  font-size: 3.5vw;
+  font-weight: 700;
+  /* width: 70%; */
+}
+.coopc-content {
+  font-size: 1.4vw;
+  color: #cdcdcd;
+  width: 84%;
+  float: right;
+}
+.coopc .coopc-member {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(100px);
+  padding: 20px;
+  border-radius: 20px;
+  height: 100%;
+}
+.coopc .coopc-one {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(219, 184, 254, 0.55) 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  font-size: 8vw;
+  font-weight: bold;
+}
+.coopc .coopc-oneinfo {
+  font-size: 1.5vw;
+  color: white;
+}
+.coopc .coopc-para {
+  color: #cccccc;
+  margin-top: 4px;
+  font-size: 1vw;
+}
